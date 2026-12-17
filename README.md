@@ -1,7 +1,7 @@
 # Smart-Home-Appliance-Monitoring-and-Control
 To develop an Android application to control and monitor electrical appliances using interactive buttons.
 
-# EXPERIMENT: SMART HOME APPLIANCE MONITORING AND CONTROL USING ANDROID STUDIO
+# EXPERIMENT: SMART HOME APPLIANCE MONITORING AND CONTROL USING ANDROID STUDIO:
 
 ## 1. AIM
 To design and develop an Android application using Android Studio to monitor and control home appliances such as lights, fans and motors through a user-friendly graphical interface with ON/OFF control facilities.
